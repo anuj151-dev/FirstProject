@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--CLOCK-->
+    <div class="panel" id="clock-panel">
+        <span class="panel-label">Clock</span>
+
+        <div class="clock-time" id="clockTime">00:00:00</div>
+        <div class="clock-ampm" id="clockAmpm">AM</div>
+        <div class="clock-date" id="clockDate">— — —</div>
+    </div>
+
+    <!--CALCULATOR-->
+    <div class="panel" id="calc-panel">
+        <span class="panel-label">Calculator</span>
+
+        <div class="calc-display">
+            <div class="calc-expr" id="calcExpr"></div>
+            <div class="calc-result" id="calcResult">0</div>
+        </div>
+
+        <div class="calc-grid">
+            <button class="btn btn-clear" onclick="calcClear()">AC</button>
+            <button class="btn btn-op" onclick="calcSign()">+/-</button>
+            <button class="btn btn-op" onclick="calcPercent()">%</button>
+            <button class="btn btn-op" onclick="calcOp('/')">÷</button>
+
+            <button class="btn btn-num"   onclick="calcNum('7')">7</button>
+            <button class="btn btn-num"   onclick="calcNum('8')">8</button>
+            <button class="btn btn-num"   onclick="calcNum('9')">9</button>
+            <button class="btn btn-op"   onclick="calcOp('*')">x</button>
+
+            <button class="btn btn-num"   onclick="calcNum('4')">4</button>
+            <button class="btn btn-num"   onclick="calcNum('5')">5</button>
+            <button class="btn btn-num"   onclick="calcNum('6')">6</button>
+            <button class="btn btn-op"   onclick="calcOp('-')">−</button>
+
+            <button class="btn btn-num"   onclick="calcNum('1')">1</button>
+            <button class="btn btn-num"   onclick="calcNum('2')">2</button>
+            <button class="btn btn-num"   onclick="calcNum('3')">3</button>
+            <button class="btn btn-op"   onclick="calcOp('+')">+</button>
+
+            <button class="btn btn-num btn-zero"   onclick="calcNum('0')">0</button>
+            <button class="btn btn-num"   onclick="calcDot()">.</button>
+            <button class="btn btn-eq"   onclick="calcEval()">=</button>
+        </div>
+    </div>
+
+    <!--STOPWATCH-->
+    <div class="panel" id="stop-panel">
+        <span class="panel-label">Stopwatch</span>
+
+        <div class="sw-display">
+            <span id="swDisplay">00:00</span><span class="sw-ms">.<span id="swMs">00</span></span>
+        </div>
+
+        <div class="sw-controls">
+            <button class="sw-btn" id="sw-start" onclick="swToggle()">Start</button>
+            <button class="sw-btn" id="sw-lap" onclick="swLap()">Lap</button>
+            <button class="sw-btn" id="sw-reset" onclick="swReset()">Reset</button>
+        </div>
+
+        <div class="lap-list" id="lapList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
